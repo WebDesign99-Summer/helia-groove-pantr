@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*
+  Font quick reference:
+  font-family: "Montserrat", sans-serif;
+  font-family: "Poppins", sans-serif;
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 20px;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #111;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Title */
+h1 {
+  margin: 0 0 8px;
+  line-height: 1.1;
+}
+
+h1 span {
+  color: #475927;
+}
+
+/* Simple nav */
+nav ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Header & section dividers */
+header {
+  border-bottom: solid 2px #474747;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+header blockquote {
+  margin: 0 0 12px;
+  font-style: italic;
+}
+
+header img {
+  display: block;
+  width: 200px;
+  max-width: 200px;
+  height: fit-content;
+}
+
+section {
+  border-bottom: solid 2px #474747;
+  padding-bottom: 8px;
+  margin: 16px 0;
+}
+
+/* Footer bar */
+footer {
+  background: #755467;
+  color: #ffffff;
+  padding: 6px 10px;
+  margin-top: 24px;
+}
+
+footer p {
+  margin: 0;
+}
